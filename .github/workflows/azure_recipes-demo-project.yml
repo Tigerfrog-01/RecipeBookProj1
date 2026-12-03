@@ -23,7 +23,7 @@ jobs:
         with:
           node-version: '24.x'
           cache: npm
-          cache-dependency-path: backend/package-lock.json
+          cache-dependency-path: package-lock.json
 
       - name: npm install backend
         working-directory: backend
